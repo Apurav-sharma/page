@@ -1,17 +1,19 @@
-import Image from "next/image";
+import Card from "./components/card";
+import Header from "./components/header";
+import Footer from "./components/footer";
 
 export default function Home() {
   return (
-    <div>
-      <div>
-        <div>Logo and search bar</div>
-        <div>buttons</div>
-        <div>login sign up button</div>
+    <div className="min-h-screen flex flex-col bg-gray-100">
+
+      <Header />
+
+      <div className="flex-1 flex justify-center py-10 px-4">
+        <Card />
       </div>
 
-      <div>
+      <Footer />
 
-      </div>
     </div>
   );
 }
